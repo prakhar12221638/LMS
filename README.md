@@ -23,5 +23,11 @@ Data is stored in a CSV file (`library_data.csv`) to maintain persistence betwee
    ```bash
    git clone https://github.com/your-username/library-management-system.git
    cd library-management-system
-2. g++ -o library_system main.cpp
-3. ./library_system
+2. Compile the program:
+   ```bash
+   g++ -o library_system main.cpp
+
+3. Run the program:
+   ```bash
+   ./library_system
+
